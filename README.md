@@ -36,7 +36,6 @@ PromptConduit captures raw events from AI coding assistants and forwards them to
 
 - **CLI:** [github.com/promptconduit/cli](https://github.com/promptconduit/cli)
 - **macOS app:** [github.com/promptconduit/app](https://github.com/promptconduit/app)
-- **Homebrew tap:** [github.com/promptconduit/homebrew-tap](https://github.com/promptconduit/homebrew-tap)
 
 ## Contributing
 

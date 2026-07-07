@@ -9,11 +9,8 @@ PromptConduit captures raw events from AI coding assistants (Claude Code, Cursor
 
 ## Install the CLI
 
-Homebrew (macOS / Linux):
-
 ```bash
-brew tap promptconduit/tap
-brew install promptconduit
+curl -fsSL https://promptconduit.dev/install | bash
 ```
 
 Or download a binary directly from [github.com/promptconduit/cli/releases](https://github.com/promptconduit/cli/releases).
