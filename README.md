@@ -1,45 +1,25 @@
-# PromptConduit Claude Code Plugins
+# PromptConduit Claude Code Plugins — Deprecated
 
-Official [Claude Code](https://claude.com/claude-code) plugin marketplace for [PromptConduit](https://promptconduit.dev).
+> **⚠️ This repository is deprecated and archived (2026-07-08).**
 
-## Install
+The PromptConduit Claude Code plugin marketplace is no longer maintained. Its only
+content was a getting-started walkthrough, which the CLI now does interactively —
+so the marketplace added a maintenance surface without adding capability.
 
-In Claude Code, add the marketplace once:
+## Get started with the CLI instead
 
-```
-/plugin marketplace add promptconduit/claude-plugins
-```
-
-Then install the plugin:
-
-```
-/plugin install promptconduit@promptconduit
+```bash
+curl -fsSL https://promptconduit.dev/install | bash
+promptconduit init
 ```
 
-## Plugins
+`promptconduit init` is a guided wizard: it signs you in through your browser,
+detects your installed AI tools (Claude Code, Cursor, Gemini CLI, Codex, Copilot),
+and installs their hooks.
 
-| Plugin | Description |
-|--------|-------------|
-| `promptconduit` | Skills and helpers for capturing AI assistant events with PromptConduit |
-
-### `promptconduit`
-
-Includes:
-
-- **`/promptconduit:getting-started`** — Walks you through installing the CLI, authenticating, and wiring up your AI assistants (Claude Code, Cursor, Gemini CLI).
-
-More skills coming soon. Contributions welcome.
-
-## What is PromptConduit?
-
-PromptConduit captures raw events from AI coding assistants and forwards them to the PromptConduit platform for observability, analytics, and replay. The CLI is open source and the platform is hosted at [promptconduit.dev](https://promptconduit.dev).
-
-- **CLI:** [github.com/promptconduit/cli](https://github.com/promptconduit/cli)
-- **macOS app:** [github.com/promptconduit/app](https://github.com/promptconduit/app)
-
-## Contributing
-
-Issues and PRs welcome at [github.com/promptconduit/claude-plugins](https://github.com/promptconduit/claude-plugins).
+- **Docs:** https://promptconduit.dev/docs
+- **CLI:** https://github.com/promptconduit/cli
+- **Editor extension:** https://github.com/promptconduit/editor-extension
 
 ## License
 
